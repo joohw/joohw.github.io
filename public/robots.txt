@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://joohw.github.io/sitemap.xml
+Sitemap: https://joohw.github.io/bua/sitemap.xml
